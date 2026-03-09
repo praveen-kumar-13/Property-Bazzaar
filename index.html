@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PropertyBazaar</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="whatsapp">
+        <img src="\assets\wa.jpg" alt="">
+    </div>
+
+    <div class="top-arrow">
+        <a href="#top"><img src="/assets/ta.png" alt=""></a>
+    </div>
+
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav class="navbar" id="top">
+
+            <h2 class="logo">PropertyBazaar</h2>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Buy</a></li>
+                <li><a href="#">Sell</a></li>
+                <li><a href="#">Agents</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <button class="post-btn">Post Property</button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Find Your Dream Property</h1>
+
+            <p>India's Fastest Growing Real Estate Platform</p>
+
+            <div class="search-box">
+
+                <input type="text" placeholder="Enter Location">
+
+                <select>
+                    <option>Property Type</option>
+                    <option>Apartment</option>
+                    <option>Villa</option>
+                    <option>Plot</option>
+                    <option>Commercial</option>
+                </select>
+
+                <select>
+                    <option>Budget</option>
+                    <option>5L - 10L</option>
+                    <option>10L - 20L</option>
+                    <option>20L+</option>
+                </select>
+
+                <button><i class="fa fa-search"></i></button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRUSTED -->
+
+    <section class="trusted">
+
+        <h2>Trusted By 10,000+ Customers</h2>
+
+        <div class="trusted-logos">
+
+            <div>Housing</div>
+            <div>MagicBricks</div>
+            <div>99Acres</div>
+            <div>SquareYards</div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PROPERTY CATEGORY -->
+
+    <section class="categories">
+
+        <h2 class="section-title">Browse Property Types</h2>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <i class="fa-solid fa-building"></i>
+                <h3>Apartments</h3>
+                <p>Modern city apartments</p>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-house"></i>
+                <h3>Villas</h3>
+                <p>Luxury independent villas</p>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-tree-city"></i>
+                <h3>Plots</h3>
+                <p>Residential land plots</p>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-city"></i>
+                <h3>Commercial</h3>
+                <p>Office and retail spaces</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="property-section">
+
+        <h2 class="section-title">Latest Properties</h2>
+
+        <div class="property-grid">
+
+
+            <!-- PROPERTY CARD 1 -->
+
+            <div class="property-card">
+
+                <div class="property-img">
+
+                    <img src="/assets/feature1.png">
+
+                    <span class="price">₹45,00,000</span>
+
+                </div>
+
+                <div class="property-content">
+
+                    <h3>Luxury Villa</h3>
+
+                    <p class="location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Chennai, Tamil Nadu
+                    </p>
+
+                    <div class="property-info">
+
+                        <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                        <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                        <span><i class="fa-solid fa-ruler-combined"></i> 2200 sqft</span>
+
+                    </div>
+
+                    <div class="property-buttons">
+
+                        <button class="contact-btn" onclick="openPopup()">
+                            Contact Agent
+                        </button>
+
+                        <button class="details-btn">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PROPERTY CARD 2 -->
+
+            <div class="property-card">
+
+                <div class="property-img">
+
+                    <img src="/assets/feature2.png">
+
+                    <span class="price">₹32,00,000</span>
+
+                </div>
+
+                <div class="property-content">
+
+                    <h3>Modern Apartment</h3>
+
+                    <p class="location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Bangalore
+                    </p>
+
+                    <div class="property-info">
+
+                        <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                        <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+                        <span><i class="fa-solid fa-ruler-combined"></i> 1600 sqft</span>
+
+                    </div>
+
+                    <div class="property-buttons">
+
+                        <button class="contact-btn" onclick="openPopup()">
+                            Contact Agent
+                        </button>
+
+                        <button class="details-btn">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PROPERTY CARD 3 -->
+
+            <div class="property-card">
+
+                <div class="property-img">
+
+                    <img src="/assets/house3.jpg">
+
+                    <span class="price">₹12,00,000</span>
+
+                </div>
+
+                <div class="property-content">
+
+                    <h3>Residential Plot</h3>
+
+                    <p class="location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Hyderabad
+                    </p>
+
+                    <div class="property-info">
+
+                        <span><i class="fa-solid fa-bed"></i> 2 Beds</span>
+                        <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+                        <span><i class="fa-solid fa-ruler-combined"></i> 1200 sqft</span>
+
+                    </div>
+
+                    <div class="property-buttons">
+
+                        <button class="contact-btn" onclick="openPopup()">
+                            Contact Agent
+                        </button>
+
+                        <button class="details-btn">
+                            View Details
+                        </button>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- AGENT CONTACT POPUP -->
+
+    <div class="popup-overlay" id="popup">
+
+        <div class="popup-box">
+
+            <span class="close-btn" onclick="closePopup()">x</span>
+
+            <h2>Contact Agent</h2>
+
+            <form>
+
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <input type="number" placeholder="Phone Number">
+
+                <textarea placeholder="Your Message"></textarea>
+
+                <button type="submit" class="send-btn">
+                    Send Enquiry
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+
+    <!-- GOOGLE MAP SECTION -->
+
+    <section class="map-section">
+
+        <h2 class="section-title">Property Location</h2>
+
+        <div class="map-container">
+
+            <iframe src="https://www.google.com/maps?q=Chennai&output=embed">
+            </iframe>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROCESS -->
+
+    <section class="process">
+
+        <h2 class="section-title">How It Works</h2>
+
+        <div class="process-grid">
+
+            <div class="step">
+                <i class="fa fa-search"></i>
+                <h3>Search Property</h3>
+                <p>Browse thousands of listings</p>
+            </div>
+
+            <div class="step">
+                <i class="fa fa-phone"></i>
+                <h3>Contact Owner</h3>
+                <p>Directly contact property owners</p>
+            </div>
+
+            <div class="step">
+                <i class="fa fa-key"></i>
+                <h3>Close Deal</h3>
+                <p>Get your dream property</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- AGENTS -->
+
+    <section class="agents">
+
+        <h2 class="section-title">Meet Our Agents</h2>
+
+        <div class="agent-grid">
+
+            <div class="agent-card">
+                <img src="/assets/rajkumar.jpg">
+                <h3>Raj Kumar</h3>
+                <p>Senior Agent</p>
+            </div>
+
+            <div class="agent-card">
+                <img src="/assets/anita.jpg">
+                <h3>Anita Sharma</h3>
+                <p>Property Consultant</p>
+            </div>
+
+            <div class="agent-card">
+                <img src="/assets/rahul.jpg">
+                <h3>Rahul Singh</h3>
+                <p>Sales Manager</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED PROPERTIES -->
+
+    <section class="properties">
+
+        <h2 class="section-title">Featured Properties</h2>
+
+        <div class="property-grid">
+
+            <div class="property-card">
+                <img src="/assets/house1.jpg">
+                <div class="property-info">
+                    <h3>Luxury Villa</h3>
+                    <p>Chennai</p>
+                    <span>₹45,00,000</span>
+                </div>
+            </div>
+
+            <div class="property-card">
+                <img src="/assets/house2.jpg">
+                <div class="property-info">
+                    <h3>Modern Apartment</h3>
+                    <p>Bangalore</p>
+                    <span>₹32,00,000</span>
+                </div>
+            </div>
+
+            <div class="property-card">
+                <img src="assets/feature3.png">
+                <div class="property-info">
+                    <h3>Residential Plot</h3>
+                    <p>Hyderabad</p>
+                    <span>₹12,00,000</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TESTIMONIAL -->
+
+    <section class="testimonial">
+
+        <h2 class="section-title">Client Testimonials</h2>
+
+        <div class="testimonial-card">
+
+            <p>
+                PropertyBazaar helped me find my dream house in just 10 days.
+                Highly recommended platform.
+            </p>
+
+            <h4>- Arun Kumar</h4>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- BLOG -->
+
+    <section class="blog">
+
+        <h2 class="section-title">Real Estate Tips</h2>
+
+        <div class="blog-grid">
+
+            <div class="blog-card">
+                <h3>How To Buy Your First Home</h3>
+                <p>Important tips for first time buyers.</p>
+            </div>
+
+            <div class="blog-card">
+                <h3>Best Cities To Invest</h3>
+                <p>Top property investment cities in India.</p>
+            </div>
+
+            <div class="blog-card">
+                <h3>Home Loan Guide</h3>
+                <p>Everything about property loans.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+        <h2>List Your Property Today</h2>
+
+        <p>Reach thousands of buyers instantly</p>
+
+        <button>Post Property</button>
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+
+    <section class="newsletter">
+
+        <h2>Subscribe for Property Updates</h2>
+
+        <input type="email" placeholder="Enter your email">
+
+        <button>Subscribe</button>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>PropertyBazaar</h3>
+                <p>India's trusted real estate platform.</p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <p>Buy Property</p>
+                <p>Sell Property</p>
+                <p>Agents</p>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <p><i class="fa-solid fa-location-dot"></i>&nbsp;&nbsp;Chennai, India</p>
+                <p><i class="fa fa-phone"></i>&nbsp;&nbsp;+91 91500 03676</p>
+                <p><i class="fa-solid fa-envelope-circle-check"></i>&nbsp;&nbsp;admin@propertybazzaar.com</p>
+            </div>
+
+        </div>
+
+        <p class="copy">© 2026 PropertyBazaar</p>
+
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
